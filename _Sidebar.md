@@ -6,7 +6,7 @@
 
 #### Agreements & Guidelines
 - [Coding Guideline](TBD)
-- [Commit Guideline](02-GUIDELINES/Commitguideline)
+- [Commit Guideline](02-GUIDELINES/Commitguideline.md)
 - [Test and Quality Guideline](TBD)
 
 
@@ -17,8 +17,8 @@
 - [Static Code Analysis](TBD)
 
 #### Knowledge Base & Research
-- [Git Usage](01-RESEARCH/Gitusage)
-- [WikiData API Usage](01-RESEARCH/WikidataAPIUsage)
+- [Git Usage](01-RESEARCH/Gitusage.md)
+- [WikiData API Usage](01-RESEARCH/WikidataAPIUsage.md)
 
  
 #### Test
