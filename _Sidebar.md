@@ -6,7 +6,7 @@
 
 #### Agreements & Guidelines
 - [Coding Guideline](TBD)
-- [Commit Guideline](02-GUIDELINES/Commitguideline.md)
+- [Commit Guideline](Commitguideline)
 - [Test and Quality Guideline](TBD)
 
 
@@ -17,8 +17,8 @@
 - [Static Code Analysis](TBD)
 
 #### Knowledge Base & Research
-- [Git Usage](01-RESEARCH/Gitusage.md)
-- [WikiData API Usage](01-RESEARCH/WikidataAPIUsage.md)
+- [Git Usage](Gitusage)
+- [WikiData API Usage](WikidataAPIUsage)
 
  
 #### Test
@@ -42,4 +42,4 @@
 
 
 ### Troubleshooting
-- [Viewing pnd_trace Files](TBD)
+- [Viewing Files](TBD)
