@@ -53,8 +53,9 @@ For loading Git on Debian/Ubuntu distros type: "apt-get install git-core"
  ### Observe differences between different commit IDs :
  - git diff dd68..a15e : Show differences between two Commit IDs.  
  - git diff HEAD~1..HEAD(firs commit): Show difference between last commit and previous one.
+ - git diff master tomato: Shows the differences between these two branches master and tomato.
 
-### Reset repositry changes :
+### Reset repository changes :
 - git reset --hard:  Undo all changes back that are staged
 - git reset --soft HEAD~1 :  Undo latest changes that are committed
 - git reset --hard HEAD~1 : Delete last commit and discard all the changes
@@ -62,7 +63,7 @@ For loading Git on Debian/Ubuntu distros type: "apt-get install git-core"
 - git clean -f : Force to clean files directly that are untracked
 
 ### Ignore unwanted files with Gitignore :
-- vi .gitignore : Specifiy files that you dont want to commit to your repository
+- vi .gitignore : Specify files that you dont want to commit to your repository
 
 
 ### Observe history in graphical form :  
@@ -73,6 +74,9 @@ For loading Git on Debian/Ubuntu distros type: "apt-get install git-core"
 - git show HEAD : Show last commit
 - git show HAED~1 : Show what is reversed.
 - git show "commitnumber": Show the specific commit ID's log 
+- git log --grep menu --oneline: list commits only contains menu word
+- git lof -Gmenu --patch: Shows the commits that added or removed the word menu from any file
+- git blame recipes/apple_pie.txt: Shows the all commits for this file.
 
 ### Handle branches :
 - git remote -v : Show the fetch and push URL for that particular remote.
@@ -100,4 +104,12 @@ To change the last commit use below commands:
 - git checkout SHA1: You can checkout to a commit
 
 ### Rebase your local repository : 
-- git rebase master: It pulls the latest changes in this repository and put your local changes on top of latest commit. There can be conflicts such as merge conflicts, so you have to resolve them.
+- git rebase origin/master: It pulls the latest changes in this repository and put your local changes on top of latest commit. There can be conflicts such as merge conflicts, so you have to resolve them.
+
+### Save your changes temporarily : 
+- git stash: It temporarily records your current state including all changes which are being tracked by git into a shelve. 
+- git stash list: List all stash records or shelves 
+- git stash apply: Apply stashed changes yo current branch
+- git stash --include-untracked: Copies the all the changes or state from index and workig area then updates working area and index with latest commit.
+- git stash clear: Remove all the stash entries. Note that those entries will then be subject to pruning, and may be impossible to recover
+

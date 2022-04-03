@@ -2,7 +2,8 @@
 - [Members](TBD)
 - [Roles](TBD)
 
-
+#### Project Development Phases
+- [Basic Django Application Setup](ProjectInitialSetup)
 
 #### Agreements & Guidelines
 - [Coding Guideline](TBD)
