@@ -1,5 +1,4 @@
 # SWE-573 Project WIKI
-
 This WIKI is used internally to share information about project phases of SWE-573 project.
 
 ### Contributors
