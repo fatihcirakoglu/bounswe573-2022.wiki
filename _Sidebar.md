@@ -4,7 +4,8 @@
 - [Basic Django Application Setup](ProjectInitialSetup)
 - [Project Mockup Designs](ProjectMockupDesign)
 - [Software Requirements Specification](RequirementsSpecification)
-- [Software Design Model]()
+- [Software Design Model](SoftwareDesignModel)
+- [Project Plan](ProjectPlan)
 
 #### Project Milestones
 - [Milestone 1]()
@@ -14,8 +15,8 @@
 - [WikiData API Usage](WikidataAPIUsage)
 #### Agreements & Guidelines
 - [Commit Guideline](Commitguideline)
-- [Coding Guideline](TBD)
-- [Test and Quality Guideline](TBD)
+- [Coding Guideline-TBD](TBD)
+- [Test and Quality Guideline-TBD](TBD)
 
 #### Quality
 - [Teams Repositories-TBD](TBD)
