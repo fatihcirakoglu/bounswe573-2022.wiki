@@ -2,7 +2,7 @@
 This WIKI is used internally to share information about project phases of SWE-573 project.
 
 ### Contributors
- Fatih CIRAKOGLU  
+ Fatih Cirakoglu  
 
 ### Observers
  Prof. Dr. Suzan Uskudarli  

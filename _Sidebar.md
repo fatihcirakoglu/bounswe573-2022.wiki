@@ -1,16 +1,13 @@
 ### Team Organization
-- [Members](TBD)
-- [Roles](TBD)
+- [Members](Members)
 #### Project Development Phases
 - [Basic Django Application Setup](ProjectInitialSetup)
-- [Project Mockup Designs]()
-- [Software Requirements Specification](RequirementsElicitation)
+- [Project Mockup Designs](ProjectMockupDesign)
+- [Software Requirements Specification](RequirementsSpecification)
 - [Software Design Model]()
-
 
 #### Project Milestones
 - [Milestone 1]()
-
 
 #### Knowledge Base & Research
 - [Git Usage](Gitusage)
@@ -21,22 +18,22 @@
 - [Test and Quality Guideline](TBD)
 
 #### Quality
-- [Teams Repositories](TBD)
-- [Defect tracking](TBD)
-- [Code Coverage](TBD)
-- [Static Code Analysis](TBD)
+- [Teams Repositories-TBD](TBD)
+- [Defect tracking-TBD](TBD)
+- [Code Coverage-TBD](TBD)
+- [Static Code Analysis-TBD](TBD)
 
 #### Test
-- [Django Tests](TBD)
+- [Django Tests-TBD](TBD)
 
 #### Docker
-- [Captain Docker Registry ](TBD)
+- [Captain Docker Registry-TBD](TBD)
 
 #### Deployment 
-- [Image Integration](TBD)
+- [Image Integration-TBD](TBD)
 
 #### Test Specification
-- [OverallDesign](TBD)
+- [OverallDesign-TBD](TBD)
 
 ### Troubleshooting
-- [Viewing Files](TBD)
+- [Viewing Files-TBD](TBD)
